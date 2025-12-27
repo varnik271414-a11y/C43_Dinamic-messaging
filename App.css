@@ -1,0 +1,16 @@
+.container{
+  display:flex;
+  justify-content:center;
+  align-items: center;
+  height: 100vh;
+  background-image:url("https://as2.ftcdn.net/jpg/04/78/57/67/1000_F_478576742_rVxOUV6xLLlNB33WOQVaNixfZgNyDuRT.jpg");
+  background-size: cover;
+}
+.message{
+  position: absolute;
+  top:50%; left:50%;
+  background-color: rgba(255,255,255,0.8);
+  padding:20px;
+  border-radius:5px;
+  
+}
